@@ -57,12 +57,19 @@
 
 ---
 
+
+
 ### 📊 GitHub Activity & Streak
 
 <div align="center">
 
 [![GitHub Streak](https://streak-stats.demolab.com/?user=Datdaocong&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
 
-[![Datdaocong's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Datdaocong&theme=tokyo-night&hide_border=true&area=true)](https://github.com/Datdaocong)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Datdaocong/Datdaocong/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Datdaocong/Datdaocong/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Datdaocong/Datdaocong/output/github-contribution-grid-snake.svg">
+</picture>
 
+</div>
 </div>
