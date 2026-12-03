@@ -1,50 +1,68 @@
 <div align="center">
 
-# ⚡ DATDAOCONG
+# ⚡ ĐÀO CÔNG ĐẠT (`@Datdaocong`)
 
-[![GitHub Profile Views](https://komarev.com/ghpvc/?username=Datdaocong&color=00e5ff&style=flat-square&label=PROFILE+VIEWS)](https://github.com/Datdaocong)
-[![GitHub Stars](https://img.shields.io/github/stars/Datdaocong?style=flat-square&color=ffb300&label=STARS)](https://github.com/Datdaocong)
-[![GitHub Followers](https://img.shields.io/github/followers/Datdaocong?style=flat-square&color=7c4dff&label=FOLLOWERS)](https://github.com/Datdaocong)
+**AIoT Undergraduate @ PTIT • Embedded Systems, Local AI & AI-Native Tooling**
 
-<br>
+[![Profile Views](https://komarev.com/ghpvc/?username=Datdaocong&label=PROFILE%20VIEWS&color=0e75b6&style=flat-square)](https://github.com/Datdaocong)
+[![GitHub Stars](https://img.shields.io/github/stars/Datdaocong?label=STARS&color=eab308&style=flat-square)](https://github.com/Datdaocong?tab=repositories)
+[![GitHub Followers](https://img.shields.io/github/followers/Datdaocong?label=FOLLOWERS&color=6366f1&style=flat-square)](https://github.com/Datdaocong)
+
+</div>
+
+---
+
+### 👨‍💻 About Me
+
+- 🎓 Second-year **Artificial Intelligence of Things (AIoT)** student at **Posts and Telecommunications Institute of Technology (PTIT)**, Hanoi.
+- 🛠️ Focused on **Edge AI / Embedded Vision (ESP32-S3)**, **Cross-Platform Desktop Apps (Tauri v2 + Rust)**, and **Multi-Agent AI Coding Workflows**.
+- 🌐 Open-source contributor (`vllm-project/vllm-omni`) and builder of local-first productivity & developer utilities.
+
+---
 
 ### 🛠️ Tech Stack & Core Skills
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-</p>
+<div align="center">
+
+**Languages**  
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+**Frameworks, Embedded & DevOps**  
+![Tauri](https://img.shields.io/badge/Tauri_v2-24C8D8?style=for-the-badge&logo=tauri&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux_/_WSL-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+</div>
 
 ---
 
-### 🔥 Featured Repositories
+### 🔥 Featured Projects & Contributions
 
-| Repository | Tech Stack | Type | Key Highlight |
-| :--- | :---: | :---: | :--- |
-| ⚡ **[edis_auto_tool](https://github.com/Datdaocong/edis_auto_tool)** | `JavaScript` `Node.js` `REST API` | **Automation** | High-performance Pure API solver with anti-401 & retry mechanics |
-| 🤖 **[ai-authorship-detector](https://github.com/Datdaocong/ai-authorship-detector)** | `Python` `NLP` `Streamlit` | **Machine Learning** | AI text detection pipeline using TF-IDF & LinearSVC |
-| 🧩 **[EDAns](https://github.com/Datdaocong/EDAns)** | `JavaScript` `Extension` | **Browser Tool** | Chrome Extension (Manifest V3) DOM automation & keybindings |
-| 📚 **[DSA-Beginner / Junior / Student](https://github.com/Datdaocong/DSA-Beginner)** | `C++` `Python` | **Algorithms** | Comprehensive Data Structures & Algorithms practice collection |
+| Project / Contribution | Tech Stack | Domain | Key Highlight |
+| :--- | :--- | :--- | :--- |
+| 📚 **Thư Phòng (Digital Reader)** | `React` `TypeScript` `Tailwind` `IndexedDB` | Web App | Local-first multi-format e-reader (`.epub`, `.pdf`, `.docx`, `.md`) with Stripe Press-inspired editorial UI & Google Drive sync |
+| 🎨 **AgentTheme Studio** | `Rust` `Desktop UI` | Developer Tool | Non-destructive theme & blur overlay customizer for AI coding agent desktop GUIs (Antigravity, Codex) |
+| ⚡ **Cirkit-Web Studio** | `Tauri v2` `TypeScript` `Rust` | Desktop App | Offline-first circuit simulator & schematic editor compiled into a standalone Windows executable |
+| 🔊 **VisualEar (AIoT System)** | `ESP32-S3` `Python` `YAMNet` `MQTT` | Edge AIoT | Real-time acoustic hazard detection system for deaf/hard-of-hearing users with Telegram alerts |
+| 🌐 **[vllm-omni (PR #9367)](https://github.com/vllm-project/vllm-omni/pull/9367)** | `Python` `LLM Inference` | Open Source | Contributed bug fix to the open-source multimodal vLLM inference engine |
+| ⚡ **[edis_auto_tool](https://github.com/Datdaocong/edis_auto_tool)** | `Node.js` `REST API` | Automation | High-performance Pure API solver with anti-401 & exponential retry mechanics |
+| 📚 **[DSA-Beginner / Junior / Student](https://github.com/Datdaocong/DSA-Beginner-Junior-Student)** | `C++` `Python` | Algorithms | Pure algorithmic implementations & data structures practice collection for technical interviews |
 
 ---
 
-### 📊 Performance & GitHub Stats
+### 📊 GitHub Activity & Streak
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Datdaocong&theme=tokyonight&column=4&margin-w=15&margin-h=15&no-bg=true" width="100%" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Datdaocong&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Datdaocong&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
+[![GitHub Streak](https://streak-stats.demolab.com/?user=Datdaocong&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Datdaocong&theme=tokyonight&hide_border=true" height="165" />
-</p>
+[![Datdaocong's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Datdaocong&theme=tokyo-night&hide_border=true&area=true)](https://github.com/Datdaocong)
 
 </div>
